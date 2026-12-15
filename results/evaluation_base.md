@@ -1,0 +1,16 @@
+# Task 4: 10-question evaluation (chunk 800, k=4, similarity search)
+
+| # | Question | Expected answer | RAG answer | Source cited | Correct? |
+|---|---|---|---|---|---|
+| 1 | What is the normal duration of the B.Tech degree at DBATU? | Eight semesters | The normal duration of the course leading to B. Tech degree will be EIGHT semesters. (Source: dbatu_cse_syllabus_2023.pdf, page 2) | dbatu_cse_syllabus_2023.pdf p2, pondicherry_btech_cse_syllabus_2023.pdf p13, pondicherry_btech_cse_syllabus_2023.pdf p3 | Y |
+| 2 | Below what attendance percentage is a DBATU student not permitted to appear for the examination, even with the 10% concession? | Below 65% | A student will not be permitted to appear for the examination if the attendance is less than 65% (Source: dbatu_cse_syllabus_2023.pdf, page 6). | dbatu_cse_syllabus_2023.pdf p6, pondicherry_btech_cse_syllabus_2023.pdf p10 | Y |
+| 3 | What CGPA is needed for a Distinction class in the DBATU B.Tech programme? | CGPA of 7.50 or above | I could not find this in the documents | pondicherry_btech_cse_syllabus_2023.pdf p11, pondicherry_btech_cse_syllabus_2023.pdf p13, pondicherry_btech_cse_syllabus_2023.pdf p14 | N |
+| 4 | What is the minimum CGPA required to pass the DBATU B.Tech programme? | 5.0 | The minimum CGPA required to pass the DBATU B.Tech programme is 5.0. (Source: dbatu_cse_syllabus_2023.pdf, page 3) | dbatu_cse_syllabus_2023.pdf p3, dbatu_cse_syllabus_2023.pdf p5, pondicherry_btech_cse_syllabus_2023.pdf p13, pondicherry_btech_cse_syllabus_2023.pdf p14 | Y |
+| 5 | What is the total internal assessment mark for a theory course at Pondicherry University? | 40 marks | The total internal assessment mark for a theory course is 40 marks. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8) | pondicherry_btech_cse_syllabus_2023.pdf p7, pondicherry_btech_cse_syllabus_2023.pdf p8 | Y |
+| 6 | How many internal assessment marks does a Pondicherry University student get for 91% to 95% attendance? | 4 marks | A student gets 4 marks for 91% to 95% attendance. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8) | pondicherry_btech_cse_syllabus_2023.pdf p12, pondicherry_btech_cse_syllabus_2023.pdf p7, pondicherry_btech_cse_syllabus_2023.pdf p8 | Y |
+| 7 | What is the minimum duration of industrial training in the GBU B.Tech CSE programme? | 4 weeks | I could not find this in the documents | dbatu_cse_syllabus_2023.pdf p2, pondicherry_btech_cse_syllabus_2023.pdf p13, pondicherry_btech_cse_syllabus_2023.pdf p3 | N |
+| 8 | What is the hostel fee for first-year students? | I could not find this in the documents | I could not find this in the documents | dbatu_cse_syllabus_2023.pdf p3, pondicherry_btech_cse_syllabus_2023.pdf p6, pondicherry_btech_cse_syllabus_2023.pdf p7 | Y |
+| 9 | Who is the current Vice-Chancellor of DBATU? | I could not find this in the documents | I could not find this in the documents | dbatu_cse_syllabus_2023.pdf p1, dbatu_cse_syllabus_2023.pdf p6, pondicherry_btech_cse_syllabus_2023.pdf p99 | Y |
+| 10 | What are the canteen opening hours? | I could not find this in the documents | I could not find this in the documents | dbatu_cse_syllabus_2023.pdf p2, pondicherry_btech_cse_syllabus_2023.pdf p10, pondicherry_btech_cse_syllabus_2023.pdf p24, pondicherry_btech_cse_syllabus_2023.pdf p6 | Y |
+
+**Accuracy: 8/10**

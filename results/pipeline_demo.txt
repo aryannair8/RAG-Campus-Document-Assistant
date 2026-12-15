@@ -1,0 +1,42 @@
+C:\Users\Aryan Nair\OneDrive\Desktop\Agentic AI\RAG-Campus-Document-Assistant\lab9_rag.py:13: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
+  from langchain_community.document_loaders import PyPDFLoader, TextLoader
+TASK 1: documents loaded
+  dbatu_cse_syllabus_2023.pdf: 73 pages
+  gbu_btech_cse_syllabus_2023.pdf: 132 pages
+  pondicherry_btech_cse_syllabus_2023.pdf: 212 pages
+  total pages: 417
+
+  chunks (chunk_size=800, overlap=100): 1191
+  sample chunk (gbu_btech_cse_syllabus_2023.pdf, page 122):
+  ---
+B.Tech CSE                                                                  Effective from 2022(Batch 2022-2026) 
+                                                                                      Annexure 29.1.1 
+122 
+ 
+7. Create a Client-Server network topology having 8 motes. Configure 2 motes as server 
+and 6 motes as client. Capture the packets and generate its pcap files. Analyze the 
+captured packets using packet analyzer tool Wireshark.  
+8. Create a wireless sensor network (WSN) topology having 20 motes of Z1 type. 
+Configure 3 motes as Sink motes and 17 motes as sender motes. Capture the packets in 
+using 6LoWPAN analyzer and also in Wireshark. Analyze the various values of 
+captured packets.  
+9. Create a wireless sensor network (WSN) topology having 15 motes of Z1 type.
+  ---
+
+TASK 2: embeddings + Chroma
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 2374.44it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  store ready in 68.5s with 1191 vectors
+  reloaded from disk in 0.0s (no re-embedding): 1191 vectors
+
+  similarity search: 'What attendance is needed to appear for the examination?' (score = distance, lower is closer)
+   score=0.647  pondicherry_btech_cse_syllabus_2023.pdf page 10: '10\n8.5 Requirement for appearing for University Examination\nThe Controller of Examinations (COE) of Pondicherr'
+   score=0.648  dbatu_cse_syllabus_2023.pdf page 6: 'For applying for Honours and Minor Degree the student has to register themselves through the \nproper system. \n'
+   score=0.826  dbatu_cse_syllabus_2023.pdf page 6: 'as such the case may be. \nIn any case the student will not be permitted for appearing the examination if the a'
+
+TASK 3: RAG chain
+  Q: What attendance is needed to appear for the examination?
+  A: To appear for the examination, the attendance requirements are as follows:
+
+*   **For Pondicherry University:** A candidate must secure not less than 75% overall attendance. Candidates with attendance greater than 60% and less than 75% may be permitted if they pay a condonation fee and provide a medical certificate from a medical officer not below the rank of Assistant Director (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 10).
+*   **For DBATU:** A minimum of 75% attendance of the classes actually conducted is required. The Dean (Academics)/Principal may grant a 10% concession for genuine reasons, but in any case, a student will not be permitted to appear for the examination if attendance is less than 65% (Source: dbatu_cse_syllabus_2023.pdf, page 6).

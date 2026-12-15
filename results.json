@@ -1,0 +1,646 @@
+{
+ "base (chunk 800, k=4, similarity)": {
+  "0": {
+   "answer": "The normal duration of the course leading to B. Tech degree will be EIGHT semesters. (Source: dbatu_cse_syllabus_2023.pdf, page 2)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p3"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "1": {
+   "answer": "A student will not be permitted to appear for the examination if the attendance is less than 65% (Source: dbatu_cse_syllabus_2023.pdf, page 6).",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "2": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p11",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p14"
+   ],
+   "ok": false,
+   "retrieved_has_answer": true
+  },
+  "3": {
+   "answer": "The minimum CGPA required to pass the DBATU B.Tech programme is 5.0. (Source: dbatu_cse_syllabus_2023.pdf, page 3)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p5",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p14"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "4": {
+   "answer": "The total internal assessment mark for a theory course is 40 marks. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8)",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "5": {
+   "answer": "A student gets 4 marks for 91% to 95% attendance. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8)",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p12",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "6": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p3"
+   ],
+   "ok": false,
+   "retrieved_has_answer": false
+  },
+  "7": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "pondicherry_btech_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "8": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p1",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p99"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "9": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10",
+    "pondicherry_btech_cse_syllabus_2023.pdf p24",
+    "pondicherry_btech_cse_syllabus_2023.pdf p6"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  }
+ },
+ "chunk 400": {
+  "0": {
+   "answer": "The normal duration of the course leading to the B. Tech degree at DBATU is EIGHT semesters. (Source: dbatu_cse_syllabus_2023.pdf, page 2)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "1": {
+   "answer": "A DBATU student is not permitted to appear for the examination if their attendance is less than 65%. (Source: dbatu_cse_syllabus_2023.pdf, page 6)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "2": {
+   "answer": "A CGPA of ≥ 7.50 is needed for a Distinction class in the DBATU B.Tech programme. (Source: dbatu_cse_syllabus_2023.pdf, page 3)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p5",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "3": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p14",
+    "pondicherry_btech_cse_syllabus_2023.pdf p17"
+   ],
+   "ok": false,
+   "retrieved_has_answer": false
+  },
+  "4": {
+   "answer": "The total internal assessment mark for a theory course is 40 marks. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8)",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "5": {
+   "answer": "A student gets 4 marks for 91% to 95% attendance. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8)",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p12",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "6": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p4",
+    "pondicherry_btech_cse_syllabus_2023.pdf p5"
+   ],
+   "ok": false,
+   "retrieved_has_answer": false
+  },
+  "7": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p10",
+    "pondicherry_btech_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "8": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p1",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "dbatu_cse_syllabus_2023.pdf p8"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "9": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  }
+ },
+ "chunk 1500": {
+  "0": {
+   "answer": "The normal duration of the course leading to B. Tech degree will be EIGHT semesters. (Source: dbatu_cse_syllabus_2023.pdf, page 2)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p18",
+    "pondicherry_btech_cse_syllabus_2023.pdf p3"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "1": {
+   "answer": "A DBATU student will not be permitted to appear for the examination if the attendance is less than 65%. (Source: dbatu_cse_syllabus_2023.pdf, page 6)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10",
+    "pondicherry_btech_cse_syllabus_2023.pdf p11"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "2": {
+   "answer": "The CGPA needed for Distinction in the DBATU B.Tech programme is ≥ 7.50. (Source: dbatu_cse_syllabus_2023.pdf, page 3)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p5",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p14"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "3": {
+   "answer": "The minimum CGPA required to pass the DBATU B.Tech programme is 5.0. (Source: dbatu_cse_syllabus_2023.pdf, page 3)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p5",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "4": {
+   "answer": "The total internal assessment mark for a theory course is 40 marks. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8)",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p10",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8",
+    "pondicherry_btech_cse_syllabus_2023.pdf p9"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "5": {
+   "answer": "For a theory course, a student gets 4 marks for 91% to 95% attendance (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8). For a practical course, a student gets 8 marks for 91% to 95% attendance (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 9).",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p11",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8",
+    "pondicherry_btech_cse_syllabus_2023.pdf p9"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "6": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "dbatu_cse_syllabus_2023.pdf p73",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p3"
+   ],
+   "ok": false,
+   "retrieved_has_answer": false
+  },
+  "7": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "8": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p1",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "dbatu_cse_syllabus_2023.pdf p8",
+    "gbu_btech_cse_syllabus_2023.pdf p81"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "9": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p24",
+    "pondicherry_btech_cse_syllabus_2023.pdf p70"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  }
+ },
+ "k=2": {
+  "0": {
+   "answer": "The normal duration of the course leading to B. Tech degree will be EIGHT semesters. (Source: dbatu_cse_syllabus_2023.pdf, page 2)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "1": {
+   "answer": "A student will not be permitted to appear for the examination if the attendance is less than 65%. (Source: dbatu_cse_syllabus_2023.pdf, page 6)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p6"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "2": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p14"
+   ],
+   "ok": false,
+   "retrieved_has_answer": false
+  },
+  "3": {
+   "answer": "The minimum CGPA required to pass the DBATU B.Tech programme is 5.0. (Source: dbatu_cse_syllabus_2023.pdf, page 3)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "4": {
+   "answer": "The total internal assessment mark for a theory course is 40 marks. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8)",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "5": {
+   "answer": "A student gets 4 marks for 91% to 95% attendance. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8)",
+   "sources": [
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "6": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13"
+   ],
+   "ok": false,
+   "retrieved_has_answer": false
+  },
+  "7": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "pondicherry_btech_cse_syllabus_2023.pdf p6"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "8": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p1",
+    "pondicherry_btech_cse_syllabus_2023.pdf p99"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "9": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p24"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  }
+ },
+ "k=8": {
+  "0": {
+   "answer": "The normal duration of the course leading to B. Tech degree will be EIGHT semesters. (Source: dbatu_cse_syllabus_2023.pdf, page 2)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p16",
+    "pondicherry_btech_cse_syllabus_2023.pdf p17",
+    "pondicherry_btech_cse_syllabus_2023.pdf p18",
+    "pondicherry_btech_cse_syllabus_2023.pdf p3",
+    "pondicherry_btech_cse_syllabus_2023.pdf p5"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "1": {
+   "answer": "A DBATU student will not be permitted to appear for the examination if the attendance is less than 65%. (Source: dbatu_cse_syllabus_2023.pdf, page 6)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10",
+    "pondicherry_btech_cse_syllabus_2023.pdf p11",
+    "pondicherry_btech_cse_syllabus_2023.pdf p12"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "2": {
+   "answer": "A CGPA of ≥ 7.50 is needed for Distinction in the DBATU B.Tech programme. (Source: dbatu_cse_syllabus_2023.pdf, page 3)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "pondicherry_btech_cse_syllabus_2023.pdf p11",
+    "pondicherry_btech_cse_syllabus_2023.pdf p12",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p14",
+    "pondicherry_btech_cse_syllabus_2023.pdf p17"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "3": {
+   "answer": "The minimum CGPA required to pass the DBATU B.Tech programme is 5.0. (Source: dbatu_cse_syllabus_2023.pdf, page 3)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p5",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p14"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "4": {
+   "answer": "The total internal assessment mark for a theory course at Pondicherry University is 40 marks. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p4",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10",
+    "pondicherry_btech_cse_syllabus_2023.pdf p4",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "5": {
+   "answer": "For a theory course, a student gets 4 marks for 91% to 95% attendance (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8). For a practical course, a student gets 8 marks for 91% to 95% attendance (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 9).",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10",
+    "pondicherry_btech_cse_syllabus_2023.pdf p12",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8",
+    "pondicherry_btech_cse_syllabus_2023.pdf p9"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "6": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "dbatu_cse_syllabus_2023.pdf p73",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p16",
+    "pondicherry_btech_cse_syllabus_2023.pdf p18",
+    "pondicherry_btech_cse_syllabus_2023.pdf p3",
+    "pondicherry_btech_cse_syllabus_2023.pdf p5"
+   ],
+   "ok": false,
+   "retrieved_has_answer": false
+  },
+  "7": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p23",
+    "pondicherry_btech_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "8": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p1",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "dbatu_cse_syllabus_2023.pdf p8",
+    "gbu_btech_cse_syllabus_2023.pdf p63",
+    "gbu_btech_cse_syllabus_2023.pdf p81",
+    "pondicherry_btech_cse_syllabus_2023.pdf p99"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "9": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p13",
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "pondicherry_btech_cse_syllabus_2023.pdf p10",
+    "pondicherry_btech_cse_syllabus_2023.pdf p24",
+    "pondicherry_btech_cse_syllabus_2023.pdf p6"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  }
+ },
+ "MMR (chunk 800, k=4)": {
+  "0": {
+   "answer": "The normal duration of the course leading to B. Tech degree will be EIGHT semesters. (Source: dbatu_cse_syllabus_2023.pdf, page 2)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p1",
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "1": {
+   "answer": "A DBATU student will not be permitted to appear for the examination if the attendance is less than 65%. (Source: dbatu_cse_syllabus_2023.pdf, page 6)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p11",
+    "pondicherry_btech_cse_syllabus_2023.pdf p9"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "2": {
+   "answer": "A CGPA of ≥ 7.50 is needed for a Distinction class. (Source: dbatu_cse_syllabus_2023.pdf, page 3)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p14",
+    "pondicherry_btech_cse_syllabus_2023.pdf p4"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "3": {
+   "answer": "The minimum CGPA required to pass the DBATU B.Tech programme is 5.0. (Source: dbatu_cse_syllabus_2023.pdf, page 3)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p13",
+    "pondicherry_btech_cse_syllabus_2023.pdf p3"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "4": {
+   "answer": "The total internal assessment mark for a theory course at Pondicherry University is 40 marks. (Source: pondicherry_btech_cse_syllabus_2023.pdf, page 8)",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "pondicherry_btech_cse_syllabus_2023.pdf p4",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7",
+    "pondicherry_btech_cse_syllabus_2023.pdf p8"
+   ],
+   "ok": true,
+   "retrieved_has_answer": true
+  },
+  "5": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p12",
+    "pondicherry_btech_cse_syllabus_2023.pdf p4",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7"
+   ],
+   "ok": false,
+   "retrieved_has_answer": true
+  },
+  "6": {
+   "answer": "I could not find this in the documents.",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "dbatu_cse_syllabus_2023.pdf p73",
+    "gbu_btech_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p16"
+   ],
+   "ok": false,
+   "retrieved_has_answer": false
+  },
+  "7": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "dbatu_cse_syllabus_2023.pdf p3",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "pondicherry_btech_cse_syllabus_2023.pdf p7"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "8": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p1",
+    "dbatu_cse_syllabus_2023.pdf p6",
+    "gbu_btech_cse_syllabus_2023.pdf p40",
+    "pondicherry_btech_cse_syllabus_2023.pdf p99"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  },
+  "9": {
+   "answer": "I could not find this in the documents",
+   "sources": [
+    "dbatu_cse_syllabus_2023.pdf p11",
+    "dbatu_cse_syllabus_2023.pdf p2",
+    "dbatu_cse_syllabus_2023.pdf p29",
+    "pondicherry_btech_cse_syllabus_2023.pdf p70"
+   ],
+   "ok": true,
+   "retrieved_has_answer": null
+  }
+ },
+ "__no_rag__": {
+  "1": "According to the academic regulations of Dr. Babasaheb Ambedkar Technological University (DBATU), the standard requirement for attendance is **75%**.\n\nWhile the university allows for a **10% concession** (usually granted by the Principal/Director on medical or valid grounds), the absolute minimum attendance required to be eligible to appear for the examination is **65%**.\n\nTherefore, a student is **not permitted** to appear for the examination if their attendance falls **below 65%**.\n\n**Key points to note:**\n*   **75%:** The mandatory attendance required for all students.\n*   **65%:** The absolute floor (75% minus the 10% concession).\n*   **Discretion:** Attendance below 65% generally results in the student being detained from the examination, and they are typically required to repeat the course/semester.\n\n*Note: It is always recommended to check the specific ordinance or the latest circulars on the official [DBATU website](https://dbatu.ac.in/) or consult your college’s examination cell, as specific departments or autonomous affiliated colleges may occasionally have stricter internal policies.*",
+  "8": "As of May 2024, the Vice-Chancellor of Dr. Babasaheb Ambedkar Technological University (DBATU), Lonere, is **Dr. Karbhari Vishwanath Kale**."
+ }
+}
